@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" fill="none">
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#d7e4f0" stroke-width=".6"/></pattern></defs>
+<rect width="1000" height="500" fill="#e8f2fb"/><rect width="1000" height="500" fill="url(#grid)"/>
+<g fill="#f8fbfe" stroke="#c5d8e9" stroke-width="1.5">
+<path d="M0 0H1000V136L943 153 880 155 828 189 774 219 743 209 715 182 665 174 611 164 592 132 560 128 557 154 530 160 500 145 461 145 448 166 410 156 370 143 337 158 304 172 270 182 245 197 246 230 263 249 278 257 267 278 230 284 219 308 190 319 175 300 150 289 160 276 135 263 129 235 105 221 82 201 70 170 0 157Z"/>
+<path d="M0 500V385L69 386 105 380 123 362 157 369 179 389 193 376 186 356 210 337 231 328 243 312 275 312 291 291 310 280 350 290 383 276 427 282 467 272 504 286 550 278 589 287 631 275 670 267 708 248 743 234 774 220 812 233 842 252 879 274 924 284 1000 280V500Z"/>
+<path d="M147 314L158 319 170 338 166 348 151 341 145 329Z M170 402L196 405 213 413 196 418 172 414Z"/>
+</g>
+<g stroke="#d8e5ee" stroke-width="1" opacity=".8"><path d="M350 337Q500 300 650 337T990 350M290 354Q500 330 700 360T990 390M310 374Q510 359 720 388T990 417M600 90Q750 110 880 70M620 107Q750 129 920 90"/></g>
+<g fill="#6b879f" font-family="Segoe UI, sans-serif" font-size="17"><text x="433" y="224" font-style="italic" letter-spacing="3">Чёрное море</text><text x="75" y="260">Греция</text><text x="365" y="377">Анатолия</text><text x="665" y="119">Северный Кавказ</text><text x="772" y="203">Грузия</text><text x="790" y="295">Армения</text><text x="827" y="54">Средняя Азия</text><text x="114" y="409" font-size="14">Эгейское море</text></g>
+<g fill="#165bbc" stroke="#fff" stroke-width="4"><circle cx="175" cy="365" r="6"/><circle cx="610" cy="294" r="6"/><circle cx="750" cy="230" r="6"/><circle cx="165" cy="270" r="6"/><circle cx="710" cy="160" r="6"/><circle cx="925" cy="90" r="6"/></g>
+<g fill="#15365b" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600"><text x="188" y="370">Милет</text><text x="585" y="326">Понт</text><text x="691" y="260">Цалка</text></g>
+</svg>

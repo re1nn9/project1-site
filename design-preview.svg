@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1060" viewBox="0 0 1440 1060">
+<rect width="1440" height="1060" fill="#e6edf5"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#15365b">
+<text x="55" y="46" font-size="20">Санамер · эскиз компоновки</text><text x="55" y="74" fill="#60758b" font-size="14">Приблизительный набросок. Рабочая версия — http://127.0.0.1:5173</text>
+<rect x="55" y="105" width="970" height="900" rx="8" fill="white"/>
+<text x="90" y="150" font-family="Georgia,serif" font-size="25">♧ Санамер</text><text x="485" y="148" font-size="12">История       Переселения       Семейное древо       Архив</text><path d="M55 175H1025" stroke="#dbe5ef"/>
+<text x="95" y="224" font-size="12" fill="#165bbc">Из поколения в поколение</text>
+<g font-family="Georgia,serif" font-size="52"><text x="95" y="292">Наши корни.</text><text x="95" y="350">Наша общая</text><text x="95" y="408">история.</text></g>
+<g font-size="14" fill="#60758b"><text x="95" y="444">От берегов Понта до Санамера.</text><text x="95" y="468">Узнай, откуда пришли наши предки,</text><text x="95" y="492">и сохрани историю своей семьи.</text></g>
+<rect x="95" y="519" width="182" height="43" rx="4" fill="#165bbc"/><text x="113" y="546" fill="white" font-size="13">Найти свою фамилию</text><text x="300" y="545" font-size="12" fill="#165bbc">Переселения</text>
+<path d="M560 575V366a205 150 0 0 1 410 0v209Z" fill="#f0f6fc"/>
+<text x="640" y="267" font-size="13">Места, которые нас связывают</text>
+<path d="M576 330Q675 305 709 343T805 318L940 347 930 434 880 453 820 443 745 460 660 433 615 453Z" fill="#e0eef9" stroke="#c5d8e9"/>
+<g fill="none" stroke="#165bbc" stroke-width="2"><path d="M612 438Q710 300 804 437" stroke-dasharray="5 5"/><path d="M804 437Q840 340 906 362"/><path d="M906 362Q734 262 624 360" stroke-dasharray="5 5"/></g>
+<g fill="#165bbc"><circle cx="612" cy="438" r="5"/><circle cx="804" cy="437" r="5"/><circle cx="906" cy="362" r="5"/></g>
+<g font-size="13"><text x="585" y="465">Милет</text><text x="788" y="464">Понт</text><text x="890" y="389">Цалка</text><text x="698" y="393" fill="#60758b" font-style="italic">Чёрное море</text></g>
+<rect x="585" y="493" width="360" height="61" rx="4" fill="white" stroke="#dbe5ef"/><text x="611" y="519" font-size="13">Разные дороги. Общая память.</text><text x="611" y="541" font-size="11" fill="#60758b">Места менялись. Семейные истории оставались.</text>
+<path d="M95 610H985M95 676H985M390 624V662M690 624V662" stroke="#dbe5ef"/>
+<text x="95" y="639" font-size="15">10 поселений</text><text x="95" y="659" fill="#60758b" font-size="11">в рукописных списках</text><text x="418" y="639" font-size="15">5 архивных листов</text><text x="418" y="659" fill="#60758b" font-size="11">отправная точка исследования</text><text x="716" y="639" font-size="15">Несколько веков пути</text><text x="716" y="659" fill="#60758b" font-size="11">от Понта к новым домам</text>
+<text x="95" y="727" font-size="12" fill="#165bbc">Семейные связи</text><text x="95" y="767" font-family="Georgia,serif" font-size="31">С какой фамилии начинается твоя история?</text>
+<rect x="95" y="795" width="890" height="173" rx="5" fill="white" stroke="#dbe5ef"/><path d="M330 795V968" stroke="#dbe5ef"/>
+<rect x="111" y="813" width="201" height="32" rx="3" fill="#f0f6fc"/><text x="124" y="835" font-size="12">Санамер</text><rect x="111" y="856" width="201" height="30" rx="3" fill="#e6effc"/><text x="124" y="877" fill="#165bbc" font-size="13">Леоновы</text><text x="124" y="909" font-size="13">Кайшевы</text><text x="124" y="941" font-size="13">Тановы</text>
+<text x="355" y="837" font-family="Georgia,serif" font-size="24">Леоновы</text><g fill="none" stroke="#a5bed7"><rect x="525" y="851" width="76" height="29" rx="3" stroke-dasharray="4 4"/><rect x="700" y="851" width="76" height="29" rx="3" stroke-dasharray="4 4"/><path d="M563 880v16h175v-16M650 896v16"/><rect x="609" y="912" width="82" height="29" rx="3"/></g><text x="355" y="958" font-size="11" fill="#60758b">Добавь первого родственника, чтобы начать древо.</text>
+<rect x="1070" y="105" width="315" height="900" rx="24" fill="white" stroke="#cad8e6" stroke-width="2"/>
+<text x="1094" y="148" font-family="Georgia,serif" font-size="23">♧ Санамер</text><text x="1094" y="182" font-size="10">История     Переселения     Семьи     Архив</text><path d="M1070 199H1385" stroke="#dbe5ef"/>
+<text x="1094" y="234" fill="#165bbc" font-size="11">Из поколения в поколение</text><g font-family="Georgia,serif" font-size="39"><text x="1094" y="285">Наши корни.</text><text x="1094" y="330">Наша общая</text><text x="1094" y="375">история.</text></g><g font-size="12" fill="#60758b"><text x="1094" y="411">От берегов Понта до Санамера.</text><text x="1094" y="432">Узнай, откуда пришли наши предки.</text></g>
+<rect x="1094" y="456" width="180" height="42" rx="4" fill="#165bbc"/><text x="1112" y="482" font-size="12" fill="white">Найти свою фамилию</text>
+<path d="M1094 727V620a134 95 0 0 1 267 0v107Z" fill="#f0f6fc"/><text x="1127" y="569" font-size="11">Места, которые нас связывают</text><path d="M1110 657Q1220 556 1307 659L1335 613" stroke="#165bbc" fill="none" stroke-width="2" stroke-dasharray="5 5"/><g fill="#165bbc"><circle cx="1110" cy="657" r="4"/><circle cx="1307" cy="659" r="4"/><circle cx="1335" cy="613" r="4"/></g><text x="1105" y="680" font-size="11">Милет</text><text x="1295" y="681" font-size="11">Понт</text><text x="1300" y="602" font-size="11">Цалка</text><text x="1115" y="710" fill="#60758b" font-size="10">Разные дороги. Общая память.</text>
+<text x="1094" y="777" fill="#165bbc" font-size="11">Семейные связи</text><text x="1094" y="816" font-family="Georgia,serif" font-size="27">С какой фамилии</text><text x="1094" y="848" font-family="Georgia,serif" font-size="27">начинается история?</text><rect x="1094" y="872" width="267" height="39" rx="4" fill="#f0f6fc" stroke="#dbe5ef"/><text x="1110" y="896" font-size="12">Санамер</text><rect x="1094" y="927" width="99" height="32" rx="4" fill="#e6effc"/><text x="1110" y="948" font-size="12" fill="#165bbc">Леоновы</text><text x="1210" y="948" font-size="12">Кайшевы</text>
+</g></svg>
