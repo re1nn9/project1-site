@@ -25,7 +25,7 @@
             </div>
             <div class="mb-2">
                 <label class="form-label" for="feedback-phone">Телефон:</label>
-                <input class="form-control" type="tel" id="feedback-phone" name="phone" autocomplete="tel" pattern="[0-9+ ]{10,}" title="Не менее 10 символов: цифры, пробелы и знак +" required>
+                <input class="form-control" type="tel" id="feedback-phone" name="phone" autocomplete="tel" maxlength="32" pattern="(?=(?:\D*\d){10,15}\D*$)\+?[0-9 \(\)\x2d]+" title="Введите от 10 до 15 цифр. Допустимы пробелы, скобки, дефисы и один + в начале." placeholder="+7 (999) 123-45-67" required>
             </div>
             <div class="mb-2">
                 <label class="form-label" for="feedback-organization">Организация:</label>
@@ -46,6 +46,8 @@
 </div>
 
 </main><footer class="wrap"><p>© 2026 Zika Vlad и Leonov Dmitry. Учебная работа по разработке Web-интерфейса.<br>Контактные данные: <a href="mailto:vladzika2007@mail.ru">vladzika2007@mail.ru</a></p></footer></body></html>
+
+
 
 
 
