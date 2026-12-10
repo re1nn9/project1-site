@@ -11,7 +11,7 @@ if(select){
  data.villages.filter(v=>!select.value||v.id===select.value).forEach(v=>{
  const names=v.families.filter(n=>normalize(n).includes(normalize(search.value)));
  if(!names.length)return;count+=names.length;
- const section=el('article','');section.append(el('h3',v.name));
+ const section=el('details','');section.className='village';section.append(el('summary',v.name));
  const list=el('ul','');list.className='surnames';names.forEach(n=>list.append(el('li',n)));section.append(list);results.append(section);
  });
  document.getElementById('count').textContent='Найдено фамилий: '+count;
@@ -19,6 +19,8 @@ if(select){
  }
  select.onchange=render;search.oninput=render;document.getElementById('clear').onclick=()=>{select.value='';search.value='';render();search.focus();};render();
  const chapters=document.getElementById('chapters');
+ const georgia = data.chapters.find(c=>c.title==='Ранние связи и переселения XVIII–XIX веков');
+ const introduction=el('article','');introduction.className='reading';introduction.append(el('h3','Откуда появились греки в Грузии'));georgia.paragraphs.slice(3).forEach(p=>introduction.append(el('p',p)));chapters.before(introduction);
  data.chapters.forEach(c=>{const d=el('details','');d.append(el('summary',c.title));const content=el('div','');content.className='reading';c.paragraphs.forEach(p=>content.append(el('p',p)));if(c.items){const ul=el('ul','');c.items.forEach(i=>ul.append(el('li',i)));content.append(ul);}d.append(content);chapters.append(d);});
  const expand=document.getElementById('expand');
  const update=()=>expand.textContent=[...chapters.children].every(d=>d.open)?'Свернуть все разделы':'Раскрыть все разделы';
@@ -28,3 +30,4 @@ if(select){
 const eras=document.getElementById('eras');
 if(eras)data.eras.forEach(e=>{const article=el('article','');article.append(el('p',e.date),el('h2',e.title),el('p',e.route),el('p',e.text));eras.append(article);});
 })();
+
