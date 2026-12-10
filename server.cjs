@@ -3,7 +3,7 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 const root = __dirname;
 const types = {'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.svg':'image/svg+xml','.jpg':'image/jpeg'};
-const allowed = new Set(['index.html', 'styles.css', 'app.js', 'data.js', 'model.js', 'map.svg', ...['', ' (2)', ' (3)', ' (4)', ' (5)'].map(s=>`photo_2026-12-03_20-31-07${s}.jpg`)]);
+const allowed = new Set(['index.html', 'journeys.html', 'feedback.html', 'feedback.js', 'privacy.html', 'styles.css', 'app.js', 'data.js', 'model.js', 'map.svg', ...['', ' (2)', ' (3)', ' (4)', ' (5)'].map(s=>`photo_2026-12-03_20-31-07${s}.jpg`)]);
 function createServer(){
   return http.createServer(async(req,res)=>{
     if(!['GET','HEAD'].includes(req.method)){res.writeHead(405,{'Allow':'GET, HEAD'});return res.end();}
