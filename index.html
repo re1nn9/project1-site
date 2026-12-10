@@ -18,14 +18,14 @@
 <body>
 
 <a class="skip" href="#main">Перейти к содержимому</a>
-<header class="header"><div class="wrap header-inner"><a class="brand" href="#">Tsalka</a><button class="menu-button" aria-expanded="false" aria-controls="navigation">Меню</button><nav class="nav" id="navigation" aria-label="Главная навигация"><details><summary>История</summary><div class="dropdown"><a href="#origins">Греки в Грузии</a><a href="#history">Исторические разделы</a><a href="journeys.html">Переселения</a></div></details><a href="#villages">Поселения</a><a href="#places">Места</a><a href="#contact">Обратная связь</a></nav></div></header>
+<header class="header"><div class="wrap header-inner"><a class="brand" href="#">Tsalka</a><button class="menu-button" aria-expanded="false" aria-controls="navigation">Меню</button><nav class="nav" id="navigation" aria-label="Главная навигация"><details><summary>История</summary><div class="dropdown"><a href="#origins">Греки в Грузии</a><a href="#history">Исторические разделы</a><a href="journeys.html">Переселения</a></div></details><a href="#villages">Поселения</a><a href="#places">Места</a><a href="feedback.html">Обратная связь</a></nav></div></header>
 <div class="film" aria-label="Фотографии Цалки"><img class="hero-photo active" src="img/hero1.jpg" alt="Цалка — фотография 1"><img class="hero-photo" src="img/hero2.jpg" alt="Цалка — фотография 2" aria-hidden="true"><img class="hero-photo" src="img/hero3.jpg" alt="Цалка — фотография 3" aria-hidden="true"><div class="film-controls"><button id="hero-next" aria-label="Следующая верхняя фотография">Следующее фото</button><button id="hero-pause" aria-pressed="false">Остановить смену</button></div></div>
 <main id="main">
 <section id="origins" class="wrap"><div class="reading"><h1>Откуда появились греки в Грузии</h1><p>В XVIII–XIX веках греческие общины переселялись на Кавказ из Понта и внутренних районов Анатолии. Одним из центров расселения стала Цалка.</p><p>В предоставленном историческом материале переселения в Восточную Грузию относятся к 1810–1840 годам. Среди мест происхождения названы Гюмюшхане и Эрзрумский вилайет.</p><p class="prototype-note">В макете показан сокращённый текст. При доработке сохраним полный материал и уточним источники.</p><a href="journeys.html">Подробнее о переселениях</a></div></section>
 <section id="villages" class="villages"><div class="wrap villages-layout"><div><h2>Поселения</h2><p>Выберите село, чтобы увидеть фамилии.</p><label for="surname">Поиск фамилии</label><input id="surname" type="search" placeholder="Например, Леоновы"><p class="prototype-note">Фамилии показаны из текущих списков сайта.</p></div><div id="village-list"></div></div></section>
 <section id="places" class="wrap"><div class="gallery-heading"><h2>Места Цалки</h2><div class="gallery-actions"><button id="previous" aria-label="Предыдущий слайд">←</button><button id="next" aria-label="Следующий слайд">→</button></div></div><div class="photo"><img id="slide-img" src="img/place1.jpg" alt="Места Цалки — фотография 1"></div><div class="caption" aria-live="polite"><p id="slide-title">Цалка и окрестности</p><span id="slide-count">1 / 5</span></div></section>
 <section id="history" class="wrap history-more"><h2>Исторические разделы</h2><details><summary>Понт, понтийские греки и урумы</summary><p>Здесь размещается существующий материал о происхождении и языке греческих общин.</p></details><details><summary>Общины и география расселения</summary><p>Здесь размещается существующий материал о поселениях и общинах.</p></details><details><summary>Переселения XVIII–XX веков</summary><p>Полная хронология остаётся на отдельной странице переселений.</p><a href="journeys.html">Открыть страницу переселений</a></details></section>
-<section id="contact" class="contact"><div class="wrap contact-grid"><div><h2>Обратная связь</h2><p>Знаете больше об истории села или хотите уточнить фамилию? Напишите нам.</p><a href="mailto:vladzika2007@mail.ru">vladzika2007@mail.ru</a><p class="prototype-note">В этом макете показано расположение формы. Отправку подключим после согласования.</p></div><form id="proposal-form"><label for="fullname">Имя и фамилия</label><input id="fullname" autocomplete="name" required><div class="form-row"><div><label for="email">Электронная почта</label><input id="email" type="email" autocomplete="email" required></div><div><label for="phone">Телефон</label><input id="phone" type="tel" autocomplete="tel" maxlength="32" pattern="(?=(?:\D*\d){10,15}\D*$)\+?[0-9 \(\)\x2d]+" title="Введите от 10 до 15 цифр. Допустимы пробелы, скобки, дефисы и один + в начале." placeholder="+7 (999) 123-45-67"></div></div><label for="organization">Организация</label><input id="organization" autocomplete="organization"><label for="message">Сообщение</label><textarea id="message" rows="4" required></textarea><label class="consent"><input type="checkbox" required><span>Согласен с <a href="privacy.html">политикой обработки персональных данных</a></span></label><button class="primary" type="submit">Проверить форму</button><p id="form-status" role="status"></p></form></div></section>
+
 </main>
 <footer><div class="wrap"><p>© 2026 Zika Vlad и Leonov Dmitry. Учебная работа по разработке Web-интерфейса.<br>Контактные данные: <a href="mailto:vladzika2007@mail.ru">vladzika2007@mail.ru</a></p></div></footer>
 <script src="data.js"></script>
@@ -45,7 +45,7 @@ const slides = ["img/place1.jpg", "img/place2.jpg", "img/place3.jpg", "img/place
 let slide = 0;
 function showSlide(step) {slide = (slide + step + slides.length) % slides.length;document.getElementById("slide-img").src = slides[slide];document.getElementById("slide-img").alt = "Места Цалки — фотография " + (slide + 1);document.getElementById("slide-title").textContent = "Места Цалки";document.getElementById("slide-count").textContent = (slide + 1) + " / " + slides.length;}
 document.getElementById("previous").addEventListener("click", () => showSlide(-1));document.getElementById("next").addEventListener("click", () => showSlide(1));
-document.getElementById("proposal-form").addEventListener("submit", event => {event.preventDefault();document.getElementById("form-status").textContent = "Поля заполнены. Это макет: сообщение не отправлено и данные не сохранены.";});
+
 </script>
 <script>
 const heroPhotos = [...document.querySelectorAll(".hero-photo")];
@@ -75,6 +75,7 @@ updateHeroTimer();
 showSlide(0);
 </script></body>
 </html>
+
 
 
 
