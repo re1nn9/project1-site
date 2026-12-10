@@ -20,14 +20,11 @@ if(select){
  select.onchange=render;search.oninput=render;document.getElementById('clear').onclick=()=>{select.value='';search.value='';render();search.focus();};render();
  const chapters=document.getElementById('chapters');
  const georgia = data.chapters.find(c=>c.title==='Ранние связи и переселения XVIII–XIX веков');
- const introduction=el('article','');introduction.className='reading';introduction.append(el('h3','Откуда появились греки в Грузии'));georgia.paragraphs.slice(3).forEach(p=>introduction.append(el('p',p)));chapters.before(introduction);
+ const introduction=el('article','');introduction.className='reading';introduction.append(el('h2','Откуда появились греки в Грузии'));georgia.paragraphs.slice(3).forEach(p=>introduction.append(el('p',p)));document.getElementById('history').append(introduction);
  data.chapters.forEach(c=>{const d=el('details','');d.append(el('summary',c.title));const content=el('div','');content.className='reading';c.paragraphs.forEach(p=>content.append(el('p',p)));if(c.items){const ul=el('ul','');c.items.forEach(i=>ul.append(el('li',i)));content.append(ul);}d.append(content);chapters.append(d);});
- const expand=document.getElementById('expand');
- const update=()=>expand.textContent=[...chapters.children].every(d=>d.open)?'Свернуть все разделы':'Раскрыть все разделы';
- chapters.addEventListener('toggle',update,true);
- expand.onclick=()=>{const open=![...chapters.children].every(d=>d.open);[...chapters.children].forEach(d=>d.open=open);update();};
 }
 const eras=document.getElementById('eras');
 if(eras)data.eras.forEach(e=>{const article=el('article','');article.append(el('p',e.date),el('h2',e.title),el('p',e.route),el('p',e.text));eras.append(article);});
 })();
+
 
